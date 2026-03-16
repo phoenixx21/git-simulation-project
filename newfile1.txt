@@ -1,4 +1,3 @@
 This is newfile1.txt created on GITHUB
-apa chapa papa 
-i am the best
-i am Arpit
+Changes are made by Suraj 1
+Changes are made by Arpit 2
